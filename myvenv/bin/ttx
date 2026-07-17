@@ -1,4 +1,4 @@
-#!/home/chowder/Documentos/data_metereo/myvenv/bin/python3
+#!/home/jesua/Documentos/Grafico_meterologico/Grafico_Meterologico/myvenv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
